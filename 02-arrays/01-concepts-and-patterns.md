@@ -1,5 +1,7 @@
 # Arrays — Concepts & Patterns
 
+> 📐 Before reading this file, read [`00-array-mathematics.md`](./00-array-mathematics.md) for the mathematical foundations that explain WHY these patterns work.
+
 ## 🧭 What is an Array?
 
 An **array** is an ordered collection of elements stored in a single, indexable sequence. You
